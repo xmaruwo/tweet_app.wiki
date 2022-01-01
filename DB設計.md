@@ -2,16 +2,16 @@
 
 | 論理名 | 物理名 | データ型 | 桁数 | 初期値 | PK | 備考 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ユーザーID  | id  | integer |  |  | ◯ |  |  | auto_increment |
-| ユーザー名  | neme  | string |  |  |  |  |  |  |
-| メールアドレス  | email  | string |  |  |  |  |  |  |
-| 画像  | image_name  | string |  | default.jpeg |  |  |  |  |
-| パスワード  | password_digest  | string |  |  |  |  |  | ハッシュ化したパスワードを格納 |
+| ユーザーID  | id  | integer |  |  | ◯ | auto_increment |
+| ユーザー名  | neme  | string |  |  |  |  |
+| メールアドレス  | email  | string |  |  |  |  |
+| 画像  | image_name  | string |  | default.jpeg |　 |  |
+| パスワード  | password_digest  | string |  |　 |  | ハッシュ化したパスワードを格納 |
 
 
 ### Post
 
 | 論理名 | 物理名 | データ型 | 桁数 | 初期値 | PK | 備考 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 投稿ID  | id  | integer |  |  |  | ◯ |  | auto_increment |
-| 投稿内容  | content  | text |  |  |  |  |  |  |
+| 投稿ID  | id  | integer |  |  | ◯ | auto_increment |
+| 投稿内容  | content  | text |  |  |  |  |
